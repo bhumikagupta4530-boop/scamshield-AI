@@ -1,0 +1,8 @@
+{
+  "name": "ScamShield AI",
+  "description": "An AI-powered scam detection platform where users can analyze phishing emails, scam SMS, fake WhatsApp messages, and other suspicious texts using Gemini AI to identify potential threats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

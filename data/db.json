@@ -1,0 +1,13 @@
+{
+  "users": [
+    {
+      "username": "bhumzz",
+      "passwordHash": "$2b$10$hAjsy0pam4H6QHRp.NEQXe2AkHC2dzOPtuye/NVs44keMpSIcw39W",
+      "fullName": "bhumika gupta",
+      "id": "usr_l4408obzh",
+      "createdAt": "2026-07-05T06:51:53.885Z",
+      "updatedAt": "2026-07-05T06:51:53.885Z"
+    }
+  ],
+  "analyses": []
+}
